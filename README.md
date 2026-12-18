@@ -1,6 +1,6 @@
 <p align="center"><img src="mochi.png" width="96" alt="모찌"></p>
 
-# 모찌 퀘스트
+# Mochi Quest
 
 오늘 한 일을 퀘스트로 완료하면 바탕화면 고양이 **모찌**가 자라는 한국어 데스크톱 RPG입니다. 서버도 계정도 없이, 기록은 내 컴퓨터에만 저장됩니다.
 
